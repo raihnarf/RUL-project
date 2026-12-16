@@ -1,0 +1,7 @@
+*.txt
+*.pkl
+*.tmp
+archive.zip
+incoming_data/
+processed_archive/
+__pycache__/
